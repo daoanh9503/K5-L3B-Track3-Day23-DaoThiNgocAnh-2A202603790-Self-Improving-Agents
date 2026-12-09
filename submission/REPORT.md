@@ -5,7 +5,7 @@
 | Mục | Ghi nhận |
 |---|---|
 | Mode và model thực dùng | _(điền)_ |
-| Lý do chọn ngưỡng trước val | _(điền)_ |
+| Lý do chọn ngưỡng trước val | Chốt trước khi có ứng viên và trước khi chạy val, để kết quả val không chi phối tiêu chuẩn. Chọn đúng ngưỡng mẫu trong khoảng cho phép của BENCHMARK: min_net_gain = 4 (b − c ≥ 4, tức +10 pp trên 40 cặp, đủ rõ so với dao động), max_broken = 2 (không để tăng ròng che việc làm hỏng nhiều bài), max_protected_broken = 0 và max_critical = 0 (cố định), max_token_increase_pct = 20 (không “cải thiện” bằng cách nhồi context), require_significance = false với alpha = 0,10 (40 cặp là ít mẫu nên p chỉ báo cáo, không làm điều kiện cứng), smoke_required = 3 (cố định). |
 | Có dùng ứng viên mẫu hoặc sửa tay không | _(điền)_ |
 
 ## Bảng từ bằng chứng
