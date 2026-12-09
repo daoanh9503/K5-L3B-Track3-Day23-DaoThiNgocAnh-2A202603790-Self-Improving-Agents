@@ -24,7 +24,7 @@ Chạy `python run.py report-tables` để sinh bảng sau. Không sửa tay.
 
 | Mục | Phân tích |
 |---|---|
-| Mỗi câu thêm vào dựa trên bằng chứng dev nào (task_id, bạn thấy gì) | _(điền)_ |
+| Mỗi câu thêm vào dựa trên bằng chứng dev nào (task_id, bạn thấy gì) | Câu 1 (chunking): dev-chunk-50ce085b3a, dev-chunk-5a0b7d48d0, dev-chunk-f227677edf — qua test visible nhưng trượt evaluator ở tag edge_empty; issue ghi “Reject empty input and nonpositive size”. Câu 2 (dedupe): dev-dedupe-0ca8583033, dev-dedupe-8b4a15e2ea, dev-dedupe-d3da4beb4a — trượt evaluator ở tag edge_order; issue ghi “Keep the first occurrence of each item in encounter order”. Câu 3 (moving average): dev-moving-average-67f4d2b7bd, dev-moving-average-e03ee8f35c, dev-moving-average-fb26dc304b — trượt evaluator ở tag edge_window; issue ghi “Reject a nonpositive window and a window longer than the input, including empty input”. Prompt v0 có câu riêng cho pagination, timestamp, money, name, settings nhưng không có cho ba họ này. target_cluster ghi chunk:edge_empty vì idea.json chỉ nhận một cụm; ba câu cùng kiểm một giả thuyết (thiếu ràng buộc biên cho các họ chưa có câu riêng). |
 | Quyết định là gì, mỗi lý do ứng với ngưỡng nào | _(điền)_ |
 | Δpass và Δtoken: dự đoán so với đo thật | _(điền)_ |
 | Bài nào đổi đạt/trượt, thuộc nhóm lỗi nào. Nêu ít nhất một bài bị làm hỏng (c), nếu không có ghi c = 0 | _(điền)_ |

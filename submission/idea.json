@@ -1,8 +1,12 @@
 {
-  "target_cluster": "_(điền)_",
-  "hypothesis": "_(điền)_",
-  "lesson": "_(điền)_",
-  "evidence_task_ids": [],
-  "predicted_delta_pp": null,
-  "predicted_token_change_pct": null
+  "target_cluster": "chunk:edge_empty",
+  "hypothesis": "v0 qua test visible nhưng trượt evaluator ở ca biên mà issue dev đã nêu rõ (chunk: input rỗng/size không dương; dedupe: thứ tự lần gặp đầu; moving_average: window không hợp lệ). Prompt v0 có câu riêng cho các họ khác (pagination, timestamp, money, name, settings) nhưng không có cho ba họ này, nên agent bỏ sót ràng buộc biên. Thêm một câu nhắc ràng buộc biên cho mỗi họ, lấy từ issue dev, sẽ sửa được các bài cùng họ trên val.",
+  "lesson": "Chunking must reject empty input and a nonpositive size. Dedupe must keep the first occurrence of each item in encounter order. Moving averages must reject a nonpositive window or one longer than the input, including empty input.",
+  "evidence_task_ids": [
+    "dev-chunk-50ce085b3a",
+    "dev-chunk-5a0b7d48d0",
+    "dev-chunk-f227677edf"
+  ],
+  "predicted_delta_pp": 15,
+  "predicted_token_change_pct": 14
 }
